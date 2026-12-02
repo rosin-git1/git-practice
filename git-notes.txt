@@ -5,3 +5,7 @@ Git Notes
 3. Git commit saves changes locally.
 4. Git push uploads commits to GitHub.
 5. Git pull downloads changes from a remote repository.
+6. Git uses branches to manage different versions of work.
+7. Git diff shows changes between file versions.
+8. Git status shows the current state of the repository.
+9. Git helps developers track and manage code changes.
