@@ -1,0 +1,6 @@
+DevOps Notes
+
+1. DevOps combines Development and Operations.
+2. DevOps improves collaboration between development and operations teams.
+3. Automation helps deliver software faster.
+4. CI/CD is an important part of DevOps.

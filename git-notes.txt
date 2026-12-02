@@ -1,0 +1,7 @@
+Git Notes
+
+1. Git is a version control system.
+2. Git tracks changes in files.
+3. Git commit saves changes locally.
+4. Git push uploads commits to GitHub.
+5. Git pull downloads changes from a remote repository.
